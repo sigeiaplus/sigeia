@@ -1,4 +1,5 @@
 User-agent: *
-Allow: /
+Allow: /$
+Disallow: /login.html
 
-Sitemap: https://sigeaplus.vercel.app/sitemap.xml
+Sitemap: https://sigeiaplus.vercel.app/sitemap.xml
