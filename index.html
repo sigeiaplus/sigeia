@@ -947,8 +947,7 @@
   const portal = document.getElementById('portalOverlay');
   function abrirPortal(e) {
     if (e) e.preventDefault();
-    portal.style.display = 'flex';
-    document.body.style.overflow = 'hidden';
+    window.location.href = 'https://sigea-auth.vercel.app/';
   }
   function fecharPortal() {
     portal.style.display = 'none';
