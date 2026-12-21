@@ -1,6 +1,6 @@
 {
-  "name": "SIGEA+ — Sistema Integrado de Gestão Escolar Avançada",
-  "short_name": "SIGEA+",
+  "name": "SIGEIA+ — Sistema Integrado de Gestão Escolar Avançada",
+  "short_name": "SIGEIA+",
   "description": "Sistema Integrado de Gestão Escolar Avançada",
   "start_url": "./login.html",
   "scope": "./",
@@ -20,7 +20,7 @@
     {
       "name": "Acessar como Professor",
       "short_name": "Professor",
-      "url": "https://sidedplus.vercel.app",
+      "url": "https://sidege.vercel.app",
       "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
