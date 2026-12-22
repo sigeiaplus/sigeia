@@ -386,6 +386,22 @@
   @media (hover:hover) { .callout-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 32px rgba(0,0,0,0.2); } }
 
   /* ─── FOOTER ─── */
+
+  /* ─── PORTAIS ─── */
+  .portals-section { max-width: 1200px; margin: 0 auto; padding: 20px 48px 100px; }
+  .portals-header { text-align: center; max-width: 640px; margin: 0 auto 44px; }
+  .portals-header .s-kicker { color: var(--purple); }
+  .portals-sub { color: var(--muted); font-size: 1rem; line-height: 1.7; margin-top: 14px; }
+  .portals-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 18px; }
+  .portal-access-card { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--ac); border-radius: 22px; padding: 28px 24px; text-decoration: none; color: var(--ink); box-shadow: 0 8px 32px rgba(26,16,64,0.07); transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s; }
+  .portal-access-card img { width: 54px; height: 54px; object-fit: contain; border-radius: 14px; }
+  .portal-access-name { font-family: 'Nunito', sans-serif; font-weight: 900; font-size: 1.15rem; letter-spacing: -0.01em; }
+  .portal-access-desc { color: var(--muted); font-size: 0.92rem; line-height: 1.65; flex: 1; }
+  .portal-access-btn { display: inline-flex; align-items: center; gap: 8px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 0.88rem; color: #fff; background: linear-gradient(135deg, var(--purple), var(--cyan)); padding: 11px 20px; border-radius: 50px; box-shadow: 0 6px 20px rgba(124,58,237,0.3); }
+  @media (hover:hover) { .portal-access-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(26,16,64,0.13); } }
+  @media (max-width: 1024px) { .portals-grid { grid-template-columns: 1fr 1fr; } .portals-section { padding: 10px 32px 80px; } }
+  @media (max-width: 640px) { .portals-section { padding: 0 16px 56px; } .portals-grid { grid-template-columns: 1fr; gap: 14px; } .portal-access-card { padding: 24px 20px; } .portal-access-btn { width: 100%; justify-content: center; padding: 14px 20px; } .portals-header { margin-bottom: 32px; } }
+
   footer { border-top: 1px solid var(--line); padding: 28px 48px; display: flex; align-items: center; justify-content: space-between; }
   .footer-logo { display: flex; align-items: center; gap: 8px; font-family: 'Nunito', sans-serif; font-weight: 900; font-size: 1rem; color: var(--muted); letter-spacing: -0.02em; text-decoration: none; }
   .footer-logo img { width: 26px; height: 26px; object-fit: contain; opacity: 0.6; }
@@ -859,6 +875,41 @@
   </div>
 </section>
 
+<!-- PORTAIS -->
+<section class="portals-section reveal" aria-label="Portais SIGEIA+">
+  <div class="portals-header">
+    <div class="s-kicker">Portais de acesso</div>
+    <h2 class="s-title">Entre pelo seu portal</h2>
+    <p class="portals-sub">Cada sistema do SIGEIA+ tem sua porta de entrada, conforme o seu perfil na escola.</p>
+  </div>
+  <div class="portals-grid">
+    <a class="portal-access-card" style="--ac:#f97316" href="https://sirede.vercel.app/">
+      <img src="sipro_logo.png" alt="SIREDE">
+      <span class="portal-access-name">SIREDE</span>
+      <span class="portal-access-desc">Secretaria e administração escolar: matrículas, turmas, resultados e encerramento do ano letivo.</span>
+      <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="portal-access-card" style="--ac:#7c3aed" href="https://sidege.vercel.app/">
+      <img src="sided_logo.png" alt="SIDEGE">
+      <span class="portal-access-name">SIDEGE</span>
+      <span class="portal-access-desc">Diário e gestão escolar do professor: chamada, notas, planejamento e relatórios da turma.</span>
+      <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="portal-access-card" style="--ac:#84cc16" href="https://sialuno.vercel.app/">
+      <img src="sialuno_logo.png" alt="SIALUNO">
+      <span class="portal-access-name">SIALUNO</span>
+      <span class="portal-access-desc">Portal do aluno e do responsável: notas, frequência e comunicados da escola em um só lugar.</span>
+      <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
+    </a>
+    <a class="portal-access-card" style="--ac:#f2b600" href="https://sigeiavaliacoes.vercel.app/">
+      <img src="avaliacoes_logo.png" alt="SIGEIA Avaliações">
+      <span class="portal-access-name">SIGEIA Avaliações</span>
+      <span class="portal-access-desc">Aplicação e correção de provas e avaliações da escola, com resultados organizados.</span>
+      <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
+    </a>
+  </div>
+</section>
+
 <!-- FOOTER -->
 <footer>
   <a class="footer-logo" href="#">
@@ -866,7 +917,7 @@
     SIGEIA
   </a>
   <span class="footer-copy">Sistema de Gestão Escolar · Todos os direitos reservados</span>
-<nav aria-label="Sistemas SIGEIA+" style="display:flex;flex-wrap:wrap;gap:16px;justify-content:center;padding:14px 16px;font-size:14px;font-weight:600"><a href="https://sirede.vercel.app/">SIREDE</a><a href="https://sidege.vercel.app/">SIDEGE</a><a href="https://sialuno.vercel.app/">SIALUNO</a></nav></footer>
+</footer>
 
 <script>
   const io = new IntersectionObserver((entries) => {
@@ -930,7 +981,7 @@
           <div class="portal-role">Correção de provas</div>
         </div>
       </a>
-      <a class="portal-link" href="https://novosipro.vercel.app">
+      <a class="portal-link" href="https://sirede.vercel.app">
         <div class="portal-card" style="--bg:#00101f;--bd:rgba(56,189,248,0.25);--ac:#38bdf8;">
           <img src="sipro_logo.png" alt="SIREDE">
           <div class="portal-name">SIREDE</div>
