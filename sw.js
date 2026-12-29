@@ -1,12 +1,12 @@
 // SIGEA+ Service Worker — v3.0
-const CACHE_NAME = 'sigea-v3';
+const CACHE_NAME = 'sigea-v4';
 
 const PRECACHE = [
   './login.html',
   './manifest.json',
-  './favicon.png',
-  './icon-192.png',
-  './icon-512.png',
+  './favicon.png?v=azul-verde-20261229',
+  './icon-192.png?v=azul-verde-20261229',
+  './icon-512.png?v=azul-verde-20261229',
 ];
 
 self.addEventListener('install', event => {
