@@ -1,8 +1,9 @@
-// SIGEA+ Service Worker — v3.0
-const CACHE_NAME = 'sigea-v4';
+// SIGEIA+ Service Worker — v5 (sem login legado)
+const CACHE_NAME = 'sigeia-v5';
 
 const PRECACHE = [
-  './login.html',
+  './',
+  './fonts.css',
   './manifest.json',
   './favicon.png?v=azul-verde-20261229',
   './icon-192.png?v=azul-verde-20261229',
@@ -30,10 +31,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
 
-  if (url.hostname.includes('supabase.co') || url.hostname.includes('googleapis.com') || url.hostname.includes('cloudflare')) {
-    event.respondWith(fetch(event.request).catch(() => new Response('', { status: 503 })));
-    return;
-  }
+  if (url.origin !== self.location.origin) return;
 
   if (event.request.destination === 'document') {
     event.respondWith(
@@ -45,7 +43,7 @@ self.addEventListener('fetch', event => {
           }
           return response;
         })
-        .catch(() => caches.match(event.request).then(cached => cached || caches.match('./login.html')))
+        .catch(() => caches.match(event.request).then(cached => cached || caches.match('./')))
     );
     return;
   }

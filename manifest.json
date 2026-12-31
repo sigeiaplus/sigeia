@@ -2,44 +2,91 @@
   "name": "SIGEIA+ — Sistema Integrado de Gestão Escolar Avançada",
   "short_name": "SIGEIA+",
   "description": "Sistema Integrado de Gestão Escolar Avançada",
-  "start_url": "./login.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#4A2C6E",
-  "theme_color": "#4A2C6E",
+  "background_color": "#f4f2ff",
+  "theme_color": "#f4f2ff",
   "lang": "pt-BR",
-  "categories": ["education", "productivity"],
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
-    { "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
-    { "src": "icon-512.png?v=azul-verde-20261229", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icon-512.png?v=azul-verde-20261229", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icon-192.png?v=azul-verde-20261229",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png?v=azul-verde-20261229",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png?v=azul-verde-20261229",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png?v=azul-verde-20261229",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ],
   "shortcuts": [
     {
-      "name": "Acessar como Professor",
-      "short_name": "Professor",
-      "url": "https://sidege.vercel.app",
-      "icons": [{ "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png" }]
+      "name": "Acessar o SIGEIA+",
+      "short_name": "Acessar",
+      "url": "https://sigeiauth.vercel.app/",
+      "icons": [
+        {
+          "src": "icon-192.png?v=azul-verde-20261229",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
-      "name": "Acessar como Aluno",
-      "short_name": "Aluno",
-      "url": "https://sialuno.vercel.app",
-      "icons": [{ "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png" }]
+      "name": "SIREDE — Secretaria",
+      "short_name": "SIREDE",
+      "url": "https://sirede.vercel.app/",
+      "icons": [
+        {
+          "src": "icon-192.png?v=azul-verde-20261229",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
-      "name": "Acessar como Secretaria",
-      "short_name": "Secretaria",
-      "url": "https://siproplus.vercel.app/secretaria_dashboard.html",
-      "icons": [{ "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png" }]
+      "name": "SIDEGE — Professor",
+      "short_name": "SIDEGE",
+      "url": "https://sidege.vercel.app/",
+      "icons": [
+        {
+          "src": "icon-192.png?v=azul-verde-20261229",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     },
     {
-      "name": "Acessar como Representante",
-      "short_name": "Representante",
-      "url": "https://sirecplus.vercel.app",
-      "icons": [{ "src": "icon-192.png?v=azul-verde-20261229", "sizes": "192x192", "type": "image/png" }]
+      "name": "SIALUNO — Aluno e responsável",
+      "short_name": "SIALUNO",
+      "url": "https://sialuno.vercel.app/",
+      "icons": [
+        {
+          "src": "icon-192.png?v=azul-verde-20261229",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ]
 }

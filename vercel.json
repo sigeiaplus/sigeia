@@ -26,8 +26,34 @@
         {
           "key": "Cross-Origin-Opener-Policy",
           "value": "same-origin-allow-popups"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; manifest-src 'self'; worker-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/login",
+      "destination": "https://sigeiauth.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/login.html",
+      "destination": "https://sigeiauth.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/entrar",
+      "destination": "https://sigeiauth.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/acesso",
+      "destination": "https://sigeiauth.vercel.app/",
+      "permanent": false
     }
   ]
 }

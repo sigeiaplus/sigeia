@@ -23,13 +23,37 @@
       }
     });
   }
-  if (escolha() === 'recusados') desligarMedicao();
+  var medicaoCarregada = false;
+  function carregarMedicao() {
+    if (medicaoCarregada) return;
+    medicaoCarregada = true;
+    window['ga-disable-' + GA_ID] = false;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', GA_ID);
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(script);
+  }
+  // Medicao so com permissao: sem escolha ou recusado, nada carrega.
+  if (escolha() === 'aceitos') carregarMedicao();
+  else desligarMedicao();
 
   function fecharBanner() {
     var b = document.getElementById('sigeia-cookies-banner');
     if (b) b.remove();
   }
+  function estiloFoco() {
+    if (document.getElementById('sigeia-legal-estilo')) return;
+    var estilo = document.createElement('style');
+    estilo.id = 'sigeia-legal-estilo';
+    estilo.textContent = '#sigeia-cookies-banner a:focus-visible,#sigeia-cookies-banner button:focus-visible,#sigeia-rodape-legal a:focus-visible,#sigeia-rodape-legal button:focus-visible{outline:3px solid #0C326F;outline-offset:2px}';
+    document.head.appendChild(estilo);
+  }
   function mostrarBanner() {
+    estiloFoco();
     fecharBanner();
     var banner = document.createElement('div');
     banner.id = 'sigeia-cookies-banner';
@@ -41,12 +65,12 @@
       '<p style="margin:6px 0 12px">Usamos cookies necessários para o sistema funcionar e, com a sua permissão, cookies de medição para contar visitas. ' +
       '<a href="/cookies.html" style="color:#0C326F;font-weight:700">Saiba mais</a></p>' +
       '<div style="display:flex;flex-wrap:wrap;gap:10px">' +
-      '<button type="button" id="sigeia-cookies-aceitar" style="flex:1;min-width:130px;min-height:44px;border:0;border-radius:10px;background:#12A437;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Aceitar</button>' +
+      '<button type="button" id="sigeia-cookies-aceitar" style="flex:1;min-width:130px;min-height:44px;border:0;border-radius:10px;background:#0B7A2A;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Aceitar</button>' +
       '<button type="button" id="sigeia-cookies-recusar" style="flex:1;min-width:130px;min-height:44px;border:1px solid #0C326F;border-radius:10px;background:#fff;color:#0C326F;font-weight:700;font-size:15px;cursor:pointer">Recusar</button>' +
       '</div>';
     document.body.appendChild(banner);
     document.getElementById('sigeia-cookies-aceitar').addEventListener('click', function () {
-      salvar('aceitos'); fecharBanner();
+      salvar('aceitos'); carregarMedicao(); fecharBanner();
     });
     document.getElementById('sigeia-cookies-recusar').addEventListener('click', function () {
       salvar('recusados'); desligarMedicao(); fecharBanner();
@@ -54,6 +78,7 @@
   }
 
   function rodape() {
+    estiloFoco();
     if (document.getElementById('sigeia-rodape-legal')) return;
     var footer = document.createElement('footer');
     footer.id = 'sigeia-rodape-legal';

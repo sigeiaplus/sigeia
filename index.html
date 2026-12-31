@@ -1,15 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZVSKPD01N1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-ZVSKPD01N1');
-</script>
-
 <meta charset="UTF-8">
 <link rel="manifest" href="/manifest.json">
 <meta name="theme-color" content="#f4f2ff">
@@ -23,12 +14,14 @@
 <meta property="og:description" content="SIGEIA+ é o Sistema de Gestão Educacional de Integração Administrativa: gestão escolar digital para professores, alunos, secretaria e responsáveis, com SIREDE, SIDEGE e SIALUNO.">
 <meta property="og:url" content="https://sigeiaplus.vercel.app/">
 <meta property="og:type" content="website">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://sigeiaplus.vercel.app/#organizacao", "name": "SIGEIA+", "url": "https://sigeiaplus.vercel.app/", "sameAs": ["https://sigeiaplus.vercel.app/", "https://sirede.vercel.app/", "https://sidege.vercel.app/", "https://sialuno.vercel.app/"]}, {"@type": "WebSite", "name": "SIGEIA+", "url": "https://sigeiaplus.vercel.app/", "publisher": {"@id": "https://sigeiaplus.vercel.app/#organizacao"}, "hasPart": [{"@type": "WebSite", "name": "SIREDE", "url": "https://sirede.vercel.app/"}, {"@type": "WebSite", "name": "SIDEGE", "url": "https://sidege.vercel.app/"}, {"@type": "WebSite", "name": "SIALUNO", "url": "https://sialuno.vercel.app/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "SIGEIA+", "url": "https://sigeiaplus.vercel.app/", "description": "Sistema de Gestão Educacional de Integração Administrativa", "inLanguage": "pt-BR", "hasPart": [{"@type": "WebSite", "name": "SIREDE", "url": "https://sirede.vercel.app/"}, {"@type": "WebSite", "name": "SIDEGE", "url": "https://sidege.vercel.app/"}, {"@type": "WebSite", "name": "SIALUNO", "url": "https://sialuno.vercel.app/"}, {"@type": "WebSite", "name": "SIGEIA Avaliações", "url": "https://sigeiavaliacoes.vercel.app/"}]}</script>
 
   <meta name="keywords" content="sistema escolar, diário digital, gestão escolar, SIGEIA, notas, frequência, secretaria escolar"/>
   <meta name="robots" content="index, follow"/>
   <meta property="og:image" content="https://sigeiaplus.vercel.app/sigea_logo.png?v=azul-verde-20261229"/>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="preload" href="/fonts/nunito-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/dm-sans-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/fonts.css" rel="stylesheet">
 <style>
   :root {
     --purple:  #7c3aed;
@@ -39,7 +32,7 @@
     --ink:     #1a1040;
     --soft:    #f4f2ff;
     --card:    #ffffff;
-    --muted:   #7c7a8e;
+    --muted:   #5f5d73;
     --line:    #e4e0f4;
     --nav-h:   68px;
   }
@@ -357,7 +350,7 @@
   .fg-orange  { background: var(--orange); }
   .feat-icon  { font-size: 1.8rem; margin-bottom: 18px; display: block; }
   .feat-title { font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 1.05rem; color: #fff; margin-bottom: 10px; }
-  .feat-desc  { font-size: 0.86rem; line-height: 1.7; color: rgba(255,255,255,0.45); }
+  .feat-desc  { font-size: 0.86rem; line-height: 1.7; color: rgba(255,255,255,0.74); }
 
   /* ─── CALLOUT ─── */
   .callout-section { padding: 100px 48px 100px; max-width: 1200px; margin: 0 auto; }
@@ -480,13 +473,13 @@
     position: absolute; top: 10px; right: 10px; width: 44px; height: 44px;
     display: flex; align-items: center; justify-content: center;
     background: none; border: none; border-radius: 50%;
-    color: rgba(255,255,255,0.45); font-size: 22px; line-height: 1; cursor: pointer;
+    color: rgba(255,255,255,0.74); font-size: 22px; line-height: 1; cursor: pointer;
     transition: color 0.2s, background 0.2s;
   }
   .portal-head { text-align: center; margin-bottom: 32px; }
   .portal-head img { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; margin-bottom: 14px; }
   .portal-title { font-family: 'Nunito', sans-serif; font-size: 22px; font-weight: 900; color: #fff; margin-bottom: 6px; }
-  .portal-sub { font-size: 13px; color: rgba(255,255,255,0.45); }
+  .portal-sub { font-size: 13px; color: rgba(255,255,255,0.74); }
   .portal-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .portal-link { display: block; text-decoration: none; }
   .portal-card {
@@ -496,7 +489,7 @@
   }
   .portal-card img { width: 44px; height: 44px; border-radius: 10px; object-fit: cover; margin-bottom: 10px; }
   .portal-name { font-family: 'Nunito', sans-serif; font-size: 15px; font-weight: 800; color: var(--ac); margin-bottom: 4px; }
-  .portal-role { font-size: 11px; color: rgba(255,255,255,0.45); }
+  .portal-role { font-size: 11px; color: rgba(255,255,255,0.74); }
   .portal-card:active { border-color: var(--ac); transform: scale(0.98); }
   @media (hover:hover) {
     .portal-card:hover { border-color: var(--ac); transform: translateY(-3px); }
@@ -671,6 +664,10 @@
   @media(min-width:641px) { .nav-drawer { display: none !important; } }
 
   /* Respeita quem prefere menos animação */
+  .skip-link { position: absolute; left: 16px; top: -60px; z-index: 400; background: var(--purple); color: #fff; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 0.9rem; text-decoration: none; padding: 10px 18px; border-radius: 50px; transition: top .2s; }
+  .skip-link:focus-visible { top: 12px; outline: 2px solid var(--ink); outline-offset: 3px; }
+  .hero-illustracao-nota { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 14px; }
+
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
     .reveal { opacity: 1; transform: none; }
@@ -683,6 +680,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=azul-verde-20261229" sizes="180x180">
 </head>
 <body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <div class="blobs" aria-hidden="true">
   <div class="blob blob-1"></div>
@@ -691,16 +689,16 @@
 </div>
 
 <!-- NAV -->
-<nav>
+<nav aria-label="Principal">
   <a class="nav-logo" href="#">
-    <img src="sigea_logo.png?v=azul-verde-20261229" alt="SIGEIA" style="width:36px;height:36px;object-fit:contain;border-radius:8px;">
+    <img src="sigea_logo.png?v=azul-verde-20261229" alt="" style="width:36px;height:36px;object-fit:contain;border-radius:8px;">
     <span>SIGEIA<span class="plus">+</span></span>
   </a>
   <a class="nav-access" href="#" onclick="abrirPortal(event)">
     Acessar SIGEIA
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
   </a>
-  <button class="nav-hamburger" id="hamburger" onclick="toggleDrawer()" aria-label="Menu" aria-expanded="false">
+  <button class="nav-hamburger" id="hamburger" onclick="toggleDrawer()" aria-label="Menu" aria-expanded="false" aria-controls="navDrawer">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -710,10 +708,11 @@
   <div class="nav-drawer-label">Sistema Escolar Inteligente</div>
   <a class="nav-drawer-cta" href="#" onclick="closeDrawer();abrirPortal(event)">
     Acessar SIGEIA
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
   </a>
 </div>
 
+<main id="conteudo">
 <!-- HERO -->
 <div class="hero-wrap">
   <div class="hero">
@@ -732,12 +731,12 @@
       </p>
       <a class="hero-cta" href="#" onclick="abrirPortal(event)">
         Entrar no sistema
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
       </a>
     </div>
 
     <div class="hero-visual">
-      <div class="card-stack">
+      <div class="card-stack" role="img" aria-label="Ilustração de telas do sistema com nomes e dados fictícios: chamada, notas e planejamento de exemplo">
         <div class="hcard hcard-1">
           <div class="hcard-label">✅ Chamada — 7º A · Hoje</div>
           <div class="hcard-row"><span><span class="dot dot-green"></span>Ana Beatriz</span><span class="badge bg-green">Presente</span></div>
@@ -763,6 +762,7 @@
           <div class="hcard-row"><span>Status</span><span class="badge bg-purple">Em dia ✓</span></div>
         </div>
       </div>
+      <p class="hero-illustracao-nota">Ilustração — nomes e dados fictícios, só de exemplo.</p>
     </div>
   </div>
 </div>
@@ -776,7 +776,7 @@
     <span class="strip-item">Planejamento Fácil</span>
     <span class="strip-item c3">✦ Relatórios Automáticos</span>
     <span class="strip-item">Secretaria Integrada</span>
-    <span class="strip-item c4">✦ Chega de Papelada</span>
+    <span class="strip-item c4">✦ Menos Papelada</span>
     <span class="strip-item">Para Professores</span>
     <span class="strip-item c1">✦ SIGEIA</span>
     <span class="strip-item">Chamada Digital</span>
@@ -784,7 +784,7 @@
     <span class="strip-item">Planejamento Fácil</span>
     <span class="strip-item c3">✦ Relatórios Automáticos</span>
     <span class="strip-item">Secretaria Integrada</span>
-    <span class="strip-item c4">✦ Chega de Papelada</span>
+    <span class="strip-item c4">✦ Menos Papelada</span>
     <span class="strip-item">Para Professores</span>
   </div>
 </div>
@@ -793,7 +793,7 @@
 <div class="stats-wrap reveal">
   <div class="stats-grid">
     <div class="stat-card">
-      <div class="stat-num sn-purple">100%</div>
+      <div class="stat-num sn-purple">Online</div>
       <div class="stat-label">Na nuvem, sem instalar nada</div>
     </div>
     <div class="stat-card">
@@ -801,11 +801,11 @@
       <div class="stat-label">Perfis de acesso diferentes</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num sn-orange">0</div>
-      <div class="stat-label">Papelada necessária</div>
+      <div class="stat-num sn-orange">Menos</div>
+      <div class="stat-label">Papelada no dia a dia</div>
     </div>
     <div class="stat-card">
-      <div class="stat-num sn-magenta">∞</div>
+      <div class="stat-num sn-magenta">Várias</div>
       <div class="stat-label">Turmas e alunos gerenciados</div>
     </div>
   </div>
@@ -822,32 +822,32 @@
   </div>
   <div class="roles-grid">
     <div class="role-card rc-purple">
-      <span class="role-icon">🎓</span>
+      <span class="role-icon" aria-hidden="true">🎓</span>
       <div class="role-name">Professor</div>
       <p class="role-desc">Chamada digital, lançamento de notas, planejamento de aulas e relatórios completos. O módulo mais completo do sistema.</p>
     </div>
     <div class="role-card rc-cyan beta">
-      <span class="role-icon">🗂️</span>
+      <span class="role-icon" aria-hidden="true">🗂️</span>
       <div class="role-name">Secretaria</div>
       <p class="role-desc">Gestão de turmas, alunos e boletins. Visão administrativa com geração de documentos em PDF.</p>
     </div>
     <div class="role-card rc-orange">
-      <span class="role-icon">⚙️</span>
+      <span class="role-icon" aria-hidden="true">⚙️</span>
       <div class="role-name">Diretor / Admin</div>
       <p class="role-desc">Visão geral, gerenciamento de usuários, turmas e acompanhamento pedagógico centralizado.</p>
     </div>
     <div class="role-card rc-dim coming dim">
-      <span class="role-icon">🎒</span>
+      <span class="role-icon" aria-hidden="true">🎒</span>
       <div class="role-name">Aluno</div>
       <p class="role-desc">Acesso às notas, frequência e comunicados. Tudo que o estudante precisa em um só lugar.</p>
     </div>
     <div class="role-card rc-dim coming dim">
-      <span class="role-icon">⭐</span>
+      <span class="role-icon" aria-hidden="true">⭐</span>
       <div class="role-name">Líder de Classe</div>
       <p class="role-desc">Representante da turma com recursos específicos para comunicação e organização coletiva.</p>
     </div>
     <div class="role-card rc-dim coming dim">
-      <span class="role-icon">🔬</span>
+      <span class="role-icon" aria-hidden="true">🔬</span>
       <div class="role-name">Especialista</div>
       <p class="role-desc">Coordenadores com acesso a relatórios detalhados de desenvolvimento dos alunos.</p>
     </div>
@@ -860,12 +860,12 @@
     <div class="s-kicker">Funcionalidades</div>
     <h2 class="s-title">O que o SIGEIA faz por você</h2>
     <div class="feat-grid">
-      <div class="feat"><div class="feat-glow fg-green"></div><span class="feat-icon">✋</span><div class="feat-title">Chamada Digital</div><p class="feat-desc">Registre presenças e faltas em segundos. Histórico completo por aluno, turma e período.</p></div>
-      <div class="feat"><div class="feat-glow fg-purple"></div><span class="feat-icon">📝</span><div class="feat-title">Lançamento de Notas</div><p class="feat-desc">Avaliações por trimestre com pesos configuráveis. Médias calculadas automaticamente.</p></div>
-      <div class="feat"><div class="feat-glow fg-cyan"></div><span class="feat-icon">📅</span><div class="feat-title">Planejamento de Aulas</div><p class="feat-desc">Planos diários, semanais, quinzenais, mensais e trimestrais. Conteúdos e objetivos organizados.</p></div>
-      <div class="feat"><div class="feat-glow fg-magenta"></div><span class="feat-icon">📊</span><div class="feat-title">Relatórios Automáticos</div><p class="feat-desc">Relatório geral da turma e individual por aluno. Exportação rápida em PDF.</p></div>
-      <div class="feat"><div class="feat-glow fg-orange"></div><span class="feat-icon">🗃️</span><div class="feat-title">Gestão de Turmas</div><p class="feat-desc">Secretaria e direção gerenciam turmas, vínculos de professores e dados de alunos com facilidade.</p></div>
-      <div class="feat"><div class="feat-glow fg-green"></div><span class="feat-icon">☁️</span><div class="feat-title">100% na Nuvem</div><p class="feat-desc">Acesse de qualquer lugar, sem instalar nada. Dados seguros e em tempo real para toda a escola.</p></div>
+      <div class="feat"><div class="feat-glow fg-green"></div><span class="feat-icon" aria-hidden="true">✋</span><div class="feat-title">Chamada Digital</div><p class="feat-desc">Registre presenças e faltas com poucos toques. Histórico completo por aluno, turma e período.</p></div>
+      <div class="feat"><div class="feat-glow fg-purple"></div><span class="feat-icon" aria-hidden="true">📝</span><div class="feat-title">Lançamento de Notas</div><p class="feat-desc">Avaliações por trimestre com pesos configuráveis. Médias calculadas automaticamente.</p></div>
+      <div class="feat"><div class="feat-glow fg-cyan"></div><span class="feat-icon" aria-hidden="true">📅</span><div class="feat-title">Planejamento de Aulas</div><p class="feat-desc">Planos diários, semanais, quinzenais, mensais e trimestrais. Conteúdos e objetivos organizados.</p></div>
+      <div class="feat"><div class="feat-glow fg-magenta"></div><span class="feat-icon" aria-hidden="true">📊</span><div class="feat-title">Relatórios Automáticos</div><p class="feat-desc">Relatório geral da turma e individual por aluno. Exportação rápida em PDF.</p></div>
+      <div class="feat"><div class="feat-glow fg-orange"></div><span class="feat-icon" aria-hidden="true">🗃️</span><div class="feat-title">Gestão de Turmas</div><p class="feat-desc">Secretaria e direção gerenciam turmas, vínculos de professores e dados de alunos com facilidade.</p></div>
+      <div class="feat"><div class="feat-glow fg-green"></div><span class="feat-icon" aria-hidden="true">☁️</span><div class="feat-title">Na Nuvem</div><p class="feat-desc">Acesse pelo navegador, sem instalar nada, onde houver internet.</p></div>
     </div>
   </div>
 </div>
@@ -874,12 +874,12 @@
 <section class="callout-section reveal">
   <div class="callout-box">
     <div class="callout-text">
-      <h2 class="callout-title">Pronto para largar<br>o papel de vez?</h2>
+      <h2 class="callout-title">Pronto para reduzir<br>o papel no dia a dia?</h2>
       <p class="callout-sub">Acesse o SIGEIA agora e comece a usar.</p>
     </div>
     <a class="callout-btn" href="#" onclick="abrirPortal(event)">
       Acessar Agora
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
     </a>
   </div>
 </section>
@@ -893,25 +893,25 @@
   </div>
   <div class="portals-grid">
     <a class="portal-access-card" style="--ac:#12A437" href="https://sirede.vercel.app/">
-      <img src="sipro_logo.png?v=azul-verde-20261229" alt="SIREDE">
+      <img src="sipro_logo.png?v=azul-verde-20261229" alt="">
       <span class="portal-access-name">SIREDE</span>
       <span class="portal-access-desc">Secretaria e administração escolar: matrículas, turmas, resultados e encerramento do ano letivo.</span>
       <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
     </a>
     <a class="portal-access-card" style="--ac:#7c3aed" href="https://sidege.vercel.app/">
-      <img src="sided_logo.png?v=azul-verde-20261229" alt="SIDEGE">
+      <img src="sided_logo.png?v=azul-verde-20261229" alt="">
       <span class="portal-access-name">SIDEGE</span>
       <span class="portal-access-desc">Diário e gestão escolar do professor: chamada, notas, planejamento e relatórios da turma.</span>
       <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
     </a>
     <a class="portal-access-card" style="--ac:#84cc16" href="https://sialuno.vercel.app/">
-      <img src="sialuno_logo.png?v=azul-verde-20261229" alt="SIALUNO">
+      <img src="sialuno_logo.png?v=azul-verde-20261229" alt="">
       <span class="portal-access-name">SIALUNO</span>
       <span class="portal-access-desc">Portal do aluno e do responsável: notas, frequência e comunicados da escola em um só lugar.</span>
       <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
     </a>
     <a class="portal-access-card" style="--ac:#f2b600" href="https://sigeiavaliacoes.vercel.app/">
-      <img src="avaliacoes_logo.png?v=azul-verde-20261229" alt="SIGEIA Avaliações">
+      <img src="avaliacoes_logo.png?v=azul-verde-20261229" alt="">
       <span class="portal-access-name">SIGEIA Avaliações</span>
       <span class="portal-access-desc">Aplicação e correção de provas e avaliações da escola, com resultados organizados.</span>
       <span class="portal-access-btn">Acessar portal <span aria-hidden="true">→</span></span>
@@ -919,10 +919,12 @@
   </div>
 </section>
 
+</main>
+
 <!-- FOOTER -->
 <footer>
   <a class="footer-logo" href="#">
-    <img src="sigea_logo.png?v=azul-verde-20261229" alt="SIGEIA" onerror="this.style.display='none'">
+    <img src="sigea_logo.png?v=azul-verde-20261229" alt="" onerror="this.style.display='none'">
     SIGEIA
   </a>
   <span class="footer-copy">Sistema de Gestão Escolar · Todos os direitos reservados</span>
@@ -963,7 +965,7 @@
     <button class="portal-close" onclick="fecharPortal()" aria-label="Fechar">✕</button>
 
     <div class="portal-head">
-      <img src="sigea_logo.png?v=azul-verde-20261229" alt="SIGEIA">
+      <img src="sigea_logo.png?v=azul-verde-20261229" alt="">
       <div class="portal-title" id="portalTitle">Qual é o seu portal?</div>
       <div class="portal-sub">Selecione o perfil de acesso correspondente</div>
     </div>
@@ -971,28 +973,28 @@
     <div class="portal-grid">
       <a class="portal-link" href="https://sidege.vercel.app">
         <div class="portal-card" style="--bg:#0d0d1a;--bd:rgba(79,125,255,0.25);--ac:#4f7dff;">
-          <img src="sided_logo.png?v=azul-verde-20261229" alt="SIDEGE">
+          <img src="sided_logo.png?v=azul-verde-20261229" alt="">
           <div class="portal-name">SIDEGE</div>
           <div class="portal-role">Professor &amp; Diretor</div>
         </div>
       </a>
       <a class="portal-link" href="https://sialuno.vercel.app">
         <div class="portal-card" style="--bg:#0a1628;--bd:rgba(18,164,55,0.25);--ac:#12A437;">
-          <img src="sialuno_logo.png?v=azul-verde-20261229" alt="SIALUNO">
+          <img src="sialuno_logo.png?v=azul-verde-20261229" alt="">
           <div class="portal-name">SIALUNO</div>
           <div class="portal-role">Aluno</div>
         </div>
       </a>
       <a class="portal-link" href="https://sigeiavaliacoes.vercel.app">
         <div class="portal-card" style="--bg:#1a1500;--bd:rgba(242,182,0,0.25);--ac:#f2b600;">
-          <img src="avaliacoes_logo.png?v=azul-verde-20261229" alt="SIGEIA AVALIAÇÕES">
+          <img src="avaliacoes_logo.png?v=azul-verde-20261229" alt="">
           <div class="portal-name">SIGEIA AVALIAÇÕES</div>
           <div class="portal-role">Correção de provas</div>
         </div>
       </a>
       <a class="portal-link" href="https://sirede.vercel.app">
         <div class="portal-card" style="--bg:#00101f;--bd:rgba(56,189,248,0.25);--ac:#38bdf8;">
-          <img src="sipro_logo.png?v=azul-verde-20261229" alt="SIREDE">
+          <img src="sipro_logo.png?v=azul-verde-20261229" alt="">
           <div class="portal-name">SIREDE</div>
           <div class="portal-role">Secretaria &amp; Admin</div>
         </div>
